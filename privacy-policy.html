@@ -24,7 +24,7 @@
   <div class="meta">Castle Wars: Kingdom Defense (城堡战争：王国防线) · Last updated: December 6, 2026</div>
 
   <div class="card">
-    <strong>Summary:</strong> The game does not require an account. Progress is stored on your device and can sync through Apple iCloud Key-Value Storage. The game offers optional rewarded ads. Releases with a diagnostics setting send Sentry crash and performance data only when you turn it on.
+    <strong>Summary:</strong> The game does not require an account. Progress is stored on your device and can sync through Apple iCloud Key-Value Storage. The game offers optional rewarded ads. Anonymous crash and performance diagnostics via Sentry help fix stability issues and can be turned off anytime in Settings.
   </div>
 
   <h2>1. Game Saves &amp; Apple iCloud Sync</h2>
@@ -41,10 +41,10 @@
     <li><strong>United States:</strong> In supported states, use <em>Settings &gt; Ad Privacy Settings</em> to opt out of the sale or sharing of your data for advertising. Google displays the choices that apply in your location.</li>
     <li>Players who unlock the optional <em>Remove Ads Pass</em> no longer load or view video advertisements.</li>
   </ul>
-  <p>Google may process IP-derived approximate location, device identifiers, ad views and interactions, and diagnostics for advertising, measurement, and service reliability. Google describes this processing in its <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Mobile Ads data disclosure</a>. To report an ad, use <em>Settings &gt; Report an inappropriate ad</em> in supported releases. The email draft may include the last ad's response ID so we can identify the ad.</p>
+  <p>Although the game has no user account system, Google may process and associate IP-derived approximate location, device identifiers, ad views, product interactions, and diagnostics at the device level for advertising, measurement, and service reliability. Google describes this processing in its <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Mobile Ads data disclosure</a>. To report an ad, use <em>Settings &gt; Report an inappropriate ad</em> in supported releases. The email draft may include the last ad's response ID so we can identify the ad.</p>
 
   <h2>4. Crash Reporting &amp; Diagnostics (Sentry)</h2>
-  <p>Sentry (<a href="https://sentry.io/privacy/" target="_blank" rel="noopener">Sentry Privacy Policy</a>) processes crash reports, error and warning logs, sampled performance traces, and device and app information such as the OS version, device model, and app build. We use this information to diagnose and fix problems. The game asks whether to send diagnostics on the first launch of releases with a diagnostics prompt and remembers your choice. You can turn it off anytime in <em>Settings &gt; Privacy &amp; Data Notice</em> to stop new collection. Earlier test builds could send diagnostics at startup. We do not use Sentry diagnostics for advertising or cross-app tracking.</p>
+  <p>Sentry (<a href="https://sentry.io/privacy/" target="_blank" rel="noopener">Sentry Privacy Policy</a>) processes anonymous crash reports, error and warning logs, sampled performance traces, and basic device and app metadata (such as OS version, device model, and app build) with default personal identifiers disabled (<code>send_default_pii = false</code>). We use this information solely to diagnose and fix stability issues, including startup crashes. Diagnostics are enabled by default and can be turned off anytime in <em>Settings &gt; Privacy &amp; Data Notice</em> to stop sending diagnostics. We do not link Sentry diagnostics to your identity or use them for advertising or cross-app tracking.</p>
 
   <h2>5. Children's Privacy</h2>
   <p>We do not knowingly collect personal information from children. Any third-party ad requests adhere to applicable platform privacy controls.</p>
@@ -75,10 +75,10 @@
     <li><strong>美国：</strong>在受支持的州，可通过「设置 &gt; 广告隐私设置」选择不出售或共享用于广告的数据。Google 会按您所在地区提供适用的选项。</li>
     <li>购买免广告卡后，游戏不再加载或播放激励视频。</li>
   </ul>
-  <p>Google 可能处理根据 IP 地址推算的粗略位置、设备标识符、广告展示及互动信息和诊断数据，用于广告、效果衡量及服务维护。详情见 <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Google 移动广告数据披露</a>。在支持的版本中，您可从「设置 &gt; 举报不当广告」打开邮件草稿，草稿可能附带最近一条广告的响应编号，便于定位广告。</p>
+  <p>尽管游戏本身不设账号系统，Google 仍可能在设备标识符层面处理并关联根据 IP 地址推算的粗略位置、设备标识符、广告展示与产品互动信息及诊断数据，用于广告投放、效果衡量及服务维护。详情见 <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Google 移动广告数据披露</a>。在支持的版本中，您可从「设置 &gt; 举报不当广告」打开邮件草稿，草稿可能附带最近一条广告的响应编号，便于定位广告。</p>
 
   <h2>4. 崩溃报告与性能诊断（Sentry）</h2>
-  <p>Sentry（<a href="https://sentry.io/privacy/" target="_blank" rel="noopener">隐私政策</a>）处理崩溃报告、错误与警告日志、抽样性能数据，以及系统版本、设备型号和游戏构建版本等信息，用于排查问题。带诊断提示的版本会在首次进入游戏时询问是否发送诊断，并记住您的选择。您可随时在「设置 &gt; 隐私与数据说明」中关闭，停止收集新的诊断数据。此前的测试版本可能在启动时发送诊断。我们不将 Sentry 诊断用于广告或跨应用追踪。</p>
+  <p>Sentry（<a href="https://sentry.io/privacy/" target="_blank" rel="noopener">隐私政策</a>）在关闭默认个人身份信息（<code>send_default_pii = false</code>）的前提下处理匿名崩溃报告、错误与警告日志、抽样性能数据，以及系统版本、设备型号和游戏构建版本等基础环境信息，仅用于排查启动与运行故障。该匿名诊断默认开启，您可随时在「设置 &gt; 隐私与数据说明」中关闭，立即停止发送新的诊断数据。我们不会将 Sentry 诊断与个人身份关联，也不会将其用于广告或跨应用追踪。</p>
 
   <h2>5. 数据保留、删除与隐私选择</h2>
   <p>存档保留到您在「存档管理」中重置或删除。连接 iCloud 时，删除存档槽也会请求移除该槽的云端副本。Apple 按其<a href="https://www.apple.com/legal/privacy/">隐私政策</a>处理购买记录和 iCloud 数据。Google 按其<a href="https://policies.google.com/technologies/retention">数据保留政策</a>处理广告数据。Sentry 诊断按项目配置的期限自动过期。支持来信保留至请求处理完毕且无需继续跟进，法律另有要求时按要求保留。</p>
